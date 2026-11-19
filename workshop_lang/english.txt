@@ -1,0 +1,37 @@
+When a Korean, Chinese or Japanese IME is in its native input mode (for example Hangul), Project Zomboid's hotkeys do nothing: Windows hands every key press to the IME, and the game never receives it.
+
+[b]This mod turns the IME off for the game window while you play and turns it back on while you type in a text box.[/b]
+
+[h2]Features[/h2]
+[list]
+[*][b]Hotkeys always work:[/b] no need to switch the IME to English mode while playing.
+[*][b]Type right away:[/b] when you click into a text box (crafting and building search, chat and others), the IME comes back in the mode you left it in, so you can type Hangul or kana at once.
+[*][b]Text being composed shows at once:[/b] the character you are still composing appears in the box, and search boxes filter by it (the crafting search list narrows as soon as you start a character). In vanilla only finished characters appear.
+[*][b]Enter keeps the last character:[/b] pressing Enter while a character is still being composed (e.g. a lone Korean consonant at the end of a chat line) keeps it. In vanilla it is lost.
+[*][b]Clicking away keeps it too:[/b] clicking elsewhere while composing keeps the character as typed text. Esc drops it.
+[*][b]Key rebinding:[/b] works with the IME in native mode; the game records the key itself.
+[/list]
+Showing the text being composed works in single-line text boxes only. Multi-line and password boxes work as in vanilla.
+
+[h2]Requirements[/h2]
+[list]
+[*]Windows. On other systems the mod does nothing.
+[*][b]ZombieBuddy[/b] (Java mod loader), enabled in the mod list
+[*]Steam launch option [b]-agentlib:zbNative --[/b] (Project Zomboid → Properties → General → Launch Options). Without it the mod does not load.
+[*]On the first start, ZombieBuddy asks once to approve [i]IMEKeyFix.jar[/i].
+[/list]
+When the mod has loaded, [i]Zomboid/console.txt[/i] contains this line:
+[code][IMEKeyFix] loaded[/code]
+
+[h2]Tested[/h2]
+Checked by hand with the Windows Korean IME and the Microsoft Japanese IME. Chinese IMEs use the same Windows mechanism and should work too, but have not been tried. Feedback is welcome.
+
+[h2]Compatibility[/h2]
+[list]
+[*]Client-side only. Only the game window is affected; other programs keep their IME state.
+[*]Changes no save data, so it is safe to add or remove at any time.
+[/list]
+
+Source: https://github.com/TalkingHand/IMEKeyFix
+
+[url=https://ko-fi.com/talkinghands2285][img]https://raw.githubusercontent.com/TalkingHand/IMEKeyFix/main/art/kofi_button.png[/img][/url]
