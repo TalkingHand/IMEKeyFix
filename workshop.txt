@@ -1,6 +1,6 @@
 version=1
 id=3825169262
-title=[42.22.2] IME Key Fix
+title=[42.23.0] IME Key Fix
 description=When a Korean, Chinese or Japanese IME is in its native input mode (for example Hangul), Project Zomboid's hotkeys do nothing: Windows hands every key press to the IME, and the game never receives it.
 description=
 description=[b]This mod turns the IME off for the game window while you play and turns it back on while you type in a text box.[/b]
